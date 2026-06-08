@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zero Foundation Tutor"
+  short_description: "Teach any subject from zero."
+  default_prompt: "Use $zero-foundation-tutor to teach me machine learning from zero."
